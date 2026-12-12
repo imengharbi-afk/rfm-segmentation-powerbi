@@ -19,6 +19,7 @@ Online Retail II (UCI Machine Learning Repository, licence CC BY 4.0), feuille �
 - Les Champions réalisent environ 55 % du chiffre d'affaires.
 - 746 clients « À risque » à relancer en priorité.
 - Taux d'annulation : 16,12 %.
+![Tableau de bord Power BI](dashboard.png)
 
 ## Contenu
 - `Groupe7_DS1.pdf` : rapport complet
